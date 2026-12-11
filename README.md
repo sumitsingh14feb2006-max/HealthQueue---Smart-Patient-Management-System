@@ -5,3 +5,4 @@ HealthQueue is a smart hospital management system for managing patient records, 
 normal priority --- is used for normal patients 
 emergency priority --- is used for emergency patients 
 critical priority --- is used for critical based patients when every doctors were busy we. used to have have reserve doctors which will be assigning in critical case only .
+# STATICS --- statics is used for cont the total number of patients.
